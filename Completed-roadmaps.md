@@ -1,4 +1,4 @@
-### 2.5 (early 2014)
+## 2.5 (early 2014)
 
 * ✓ Add Security::encrypt() and Security::decrypt() as wrappers around mcrpyt + AES-256. *markstory*
 * ✓ Add Memcached caching engine. *kamisama*
