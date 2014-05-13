@@ -1,3 +1,12 @@
+### 2.5 (early 2014)
+
+* ✓ Add Security::encrypt() and Security::decrypt() as wrappers around mcrpyt + AES-256. *markstory*
+* ✓ Add Memcached caching engine. *kamisama*
+* ✓ Add `Cache::remember()` to make it simple to do read-through caching. *markstory*
+* ✓ Avoid starting session if it's known to be empty. *ADmad*
+* ✓ CompletionShell added.
+* ✓ Event priorities between global and local events are unified.
+
 ## 2.4 (2013 q3)
 
 * ✓ Improve stateless authenticator usage for `AuthComponent`
