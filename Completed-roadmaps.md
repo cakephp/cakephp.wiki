@@ -1,3 +1,7 @@
+## Completed Versions
+
+* [[2.6 Roadmap]]
+
 ## 2.5 (early 2014)
 
 * ✓ Add Security::encrypt() and Security::decrypt() as wrappers around mcrpyt + AES-256. *markstory*
