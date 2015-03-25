@@ -1,5 +1,3 @@
-## Completed Roadmaps
-
 * [[2.6 Roadmap]]
 
 ## 2.5 (early 2014)
