@@ -4,12 +4,11 @@ Some problems that are observed by users are not bugs but expected behavior, or 
 
 Auto-quoting is _off_ by default.
 
-Canonical Duplicate: https://github.com/cakephp/cakephp/issues/4028
-
-Docs: http://book.cakephp.org/3.0/en/orm/database-basics.html#identifier-quoting
+* Canonical Duplicate: https://github.com/cakephp/cakephp/issues/4028
+* Docs: http://book.cakephp.org/3.0/en/orm/database-basics.html#identifier-quoting
 
 ## Translated strings and single-quotes
 
 A single quote is the escape character.
 
-Canonical Duplicate: https://github.com/cakephp/cakephp/issues/6145
+* Canonical Duplicate: https://github.com/cakephp/cakephp/issues/6145
