@@ -13,3 +13,7 @@ A single quote is the escape character.
 
 * Issue: https://github.com/cakephp/cakephp/issues/6145
 * Docs : http://book.cakephp.org/3.0/en/core-libraries/internationalization-and-localization.html#using-variables-in-translation-messages
+
+## Examples of Great Issue Reports
+
+* https://github.com/cakephp/cakephp/issues/6733
