@@ -8,7 +8,6 @@ how to use the framework correctly, please visit one of the following:
  
 [The CakePHP Manual](http://book.cakephp.org)
 [The CakePHP online API](http://api.cakephp.org)
-[The CakePHP Google Group](http://groups.google.com/group/cake-php) 
 [Stackoverflow](http://stackoverflow.com/questions/tagged/cakephp) 
  
 or the #cakephp channel on irc.freenode.net, where we will be more than
