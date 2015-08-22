@@ -1,4 +1,5 @@
 * [[3.0 Roadmap]]
+* [[2.7 Roadmap]]
 * [[2.6 Roadmap]]
 
 ## 2.5 (early 2014)
