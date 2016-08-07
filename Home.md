@@ -1,4 +1,4 @@
-# Contributing to CakePHP.
+# Contributing to CakePHP
 
 There are lots of ways you can help with CakePHP. We have [guides in the book](http://book.cakephp.org/3.0/en/contributing.html) on the most common ways you can help.
 
