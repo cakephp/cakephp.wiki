@@ -1,6 +1,10 @@
+# Contributing to CakePHP.
+
+There are lots of ways you can help with CakePHP. We have [guides in the book](http://book.cakephp.org/3.0/en/contributing.html) on the most common ways you can help.
+
 ## Roadmaps
 
-Interested in what is coming in future versions of CakePHP:
+Discover what is coming in future versions of CakePHP:
 
 #### 4.x
 
