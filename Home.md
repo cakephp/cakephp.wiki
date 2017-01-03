@@ -14,6 +14,8 @@ Discover what is coming in future versions of CakePHP:
 
 * [[3.4 Roadmap]]
 * [[3.5 Roadmap]]
+* [[3.6 Roadmap]]
+
 
 #### 2.x
 
