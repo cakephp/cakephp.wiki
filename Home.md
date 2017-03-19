@@ -18,7 +18,7 @@ Discover what is coming in future versions of CakePHP:
 
 #### 2.x
 
-* [[2.9 Roadmap]]
+2.10 does not currently have a planned roadmap, and its feature set is relying on community involvement.
 
 
 For roadmaps for existing versions see, the [[Completed roadmaps]] page.
