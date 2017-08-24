@@ -12,7 +12,7 @@ Discover what is coming in future versions of CakePHP:
 
 #### 3.x 
 
-* [[3.5 Roadmap]]
+
 * [[3.6 Roadmap]]
 
 
