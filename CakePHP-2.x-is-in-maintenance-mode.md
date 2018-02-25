@@ -10,3 +10,5 @@ Doing so will unfortunately increase our maintenance overhead. We appreciate you
 
 Thanks for understanding.
 ```
+
+You can look into [Shim](https://github.com/dereuromark/cakephp-shim) plugin and backport 3.x functionality there. This will continue to help bridging the two major versions.
