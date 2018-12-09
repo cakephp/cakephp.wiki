@@ -13,13 +13,16 @@ Discover what is coming in future versions of CakePHP:
 
 #### 3.x 
 
+3.7 is the last planned feature release for 3.x. We may do a 3.8 release if there are enough community contributions. Once 4.0.0 is released, we plan to:
 
-* [[3.7 Roadmap]]
-
+* Release bug fixes for *18 months*.
+* Release security fixes for *36 months*.
 
 #### 2.x
 
-2.x is no longer receiving feature releases. We are continuing bugfixes until after 4.0 releases.
+2.x is no longer receiving feature releases. After 4.0.0 releases, we plan to:
 
+* Release bugfixes for *12 months*.
+* Release security fixes for *18 months*.
 
 For roadmaps for existing versions see, the [[Completed roadmaps]] page.
