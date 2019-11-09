@@ -1,4 +1,3 @@
-* [[3.8 Roadmap]]
 * [[3.7 Roadmap]]
 * [[3.6 Roadmap]]
 * [[3.5 Roadmap]]
