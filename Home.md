@@ -15,14 +15,14 @@ Discover what is coming in future versions of CakePHP:
 
 3.8 is the last planned feature release for 3.x. We will do a 3.9 release to add additional backports and community contributions. Once 4.0.0 is released, we plan to:
 
-* Release bug fixes for *18 months*.
-* Release security fixes for *36 months*.
+* Release bug fixes until June 15 2021 (*18 months* after 4.0.0).
+* Release security fixes until December 15 2022 (*36 months* after 4.0.0).
 
 #### 2.x
 
 2.x is no longer receiving feature releases. After 4.0.0 releases, we plan to:
 
-* Release bugfixes for *12 months*.
-* Release security fixes for *18 months*.
+* Release bugfixes until December 15 2020 (*12 months* after 4.0.0).
+* Release security fixes for June 15 2021 (*18 months* after 4.0.0).
 
 For roadmaps for existing versions see, the [[Completed roadmaps]] page.
