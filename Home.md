@@ -8,7 +8,6 @@ Discover what is coming in future versions of CakePHP:
 
 #### 4.x
 
-* [[4.0 Roadmap]]
 * [[4.1 Roadmap]]
 
 #### 3.x 
