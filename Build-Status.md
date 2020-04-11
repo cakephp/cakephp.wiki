@@ -21,5 +21,5 @@ These are the current build status for master/default branches.
 
 [![codesniffer](https://img.shields.io/travis/com/cakephp/cakephp-codesniffer/master?style=flat-square&label=codesniffer)](https://travis-ci.com/cakephp/cakephp-codesniffer)
 [![phinx](https://img.shields.io/travis/com/cakephp/phinx/master?style=flat-square&label=phinx)](https://travis-ci.com/cakephp/phinx)
-
+[![plugin-installer](https://img.shields.io/travis/com/cakephp/plugin-installer/master?style=flat-square&label=plugin-installer)](https://travis-ci.com/cakephp/plugin-installer)
 
