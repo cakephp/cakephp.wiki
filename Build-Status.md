@@ -6,7 +6,7 @@ These are the current build status for master/default branches.
 
 [![cakephp](https://img.shields.io/travis/com/cakephp/cakephp/master?style=flat-square&label=cakephp)](https://travis-ci.com/cakephp/cakephp)
 [![chronos](https://img.shields.io/travis/com/cakephp/chronos/master?style=flat-square&label=chronos)](https://travis-ci.com/cakephp/chronos)
-[![app](https://img.shields.io/travis/com/cakephp/app/master?style=flat-square&label=app)](https://travis-ci.com/cakephp/app)
+[![app](https://img.shields.io/github/workflow/status/cakephp/app/CakePHP%20App%20CI/master?style=flat-square&label=app)](https://github.com/cakephp/app/actions)
 [![docs](https://img.shields.io/travis/com/cakephp/app/master?style=flat-square&label=docs)](https://travis-ci.com/cakephp/docs)
 
 ## Plugins
