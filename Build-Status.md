@@ -14,6 +14,8 @@ These are the current build status for master/default branches.
 [![bake](https://img.shields.io/travis/com/cakephp/bake/master?style=flat-square&label=bake)](https://travis-ci.com/cakephp/bake)
 [![debugkit](https://img.shields.io/travis/com/cakephp/debug_kit/master?style=flat-square&label=debug_kit)](https://travis-ci.com/cakephp/debut_kit)
 [![twigview](https://img.shields.io/travis/com/cakephp/twig-view/master?style=flat-square&label=twig-view)](https://travis-ci.com/cakephp/twig-view)
+[![authorization](https://img.shields.io/travis/com/cakephp/authorization/master?style=flat-square&label=authorization)](https://travis-ci.com/cakephp/authorization)
+[![authentication](https://img.shields.io/travis/com/cakephp/authentication/master?style=flat-square&label=authentication)](https://travis-ci.com/cakephp/authentication)
 [![migrations](https://img.shields.io/travis/com/cakephp/migrations/4.x?style=flat-square&label=migrations%204.x)](https://travis-ci.com/cakephp/migrations)
 [![localized](https://img.shields.io/travis/com/cakephp/localized/master?style=flat-square&label=localized)](https://travis-ci.com/cakephp/localized)
 [![elastic-search](https://img.shields.io/travis/com/cakephp/elastic-search/master?style=flat-square&label=elastic-search)](https://travis-ci.com/cakephp/elastic-search)
