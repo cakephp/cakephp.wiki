@@ -1,8 +1,18 @@
-# Contributing to CakePHP
+## Version map
+
+| CakePHP core | branch | CakePHP core | PHP min |
+| --- | --- | --- | --- |
+| 2.x [EOL] | 2.x | 4.x | PHP 5.4 |
+| 3.x | 3.x | 4.x | PHP 5.6 |
+| 4.x | master | 4.x | PHP 7.2 |
+
+Note: PHP 8+ compatibility with CakePHP 4.2+.
+
+## Contributing to CakePHP
 
 There are lots of ways you can help with CakePHP. We have [guides in the book](http://book.cakephp.org/4/en/contributing.html) on the most common ways you can help.
 
-## What's Next
+### What's Next
 
 We are actively working the next release of CakePHP 4 while CakePHP 3 is in maintenance mode.
 Check out the active roadmaps below to see what the team is thinking about!
