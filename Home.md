@@ -1,7 +1,7 @@
 ## Version map
 
 | CakePHP core | branch | PHP min | PHP max |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | 2.x [EOL] | 2.x | PHP 7.4 |
 | 3.x | 3.x / 3.next | PHP 5.6 | PHP 7.4 |
 | 4.x | master / 4.next | PHP 7.2 | Latest |
