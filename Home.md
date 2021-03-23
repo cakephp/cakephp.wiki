@@ -37,6 +37,6 @@ Check out the active roadmaps below to see what the team is thinking about!
 2.x is no longer receiving feature releases.
 
 * Release bugfixes until December 15 2020 (*12 months* after 4.0.0).
-* Release security fixes for June 15 2021 (*18 months* after 4.0.0).
+* Release security fixes until June 15 2021 (*18 months* after 4.0.0).
 
 For roadmaps for existing versions see, the [[Archived Roadmaps]] page.
