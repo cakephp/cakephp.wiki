@@ -34,7 +34,7 @@ Check out the active roadmaps below to see what the team is thinking about!
 
 #### 2.x Security Mode
 
-2.x is no longer receiving feature releases.
+2.x is no longer receiving bug fix releases.
 
 * Release bugfixes until December 15 2020 (*12 months* after 4.0.0).
 * Release security fixes until June 15 2021 (*18 months* after 4.0.0).
