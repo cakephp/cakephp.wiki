@@ -27,9 +27,9 @@ Check out the active roadmaps below to see what the team is thinking about!
 
 #### 3.x Maintenance Mode
 
-3.9 was the last planned feature release for 3.x. 
+3.10 is the last planned feature release for 3.x. 
 
-* Release bug fixes until June 15 2021 (*18 months* after 4.0.0).
+* Release bug fixes until December 15 2021 (*24 months* after 4.0.0).
 * Release security fixes until December 15 2022 (*36 months* after 4.0.0).
 
 #### 2.x Security Mode
