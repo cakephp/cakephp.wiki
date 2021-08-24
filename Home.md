@@ -33,9 +33,9 @@ We are actively working on the next release of CakePHP 4, and starting developme
 * Release bug fixes until December 15 2021 (*24 months* after 4.0.0).
 * Release security fixes until December 15 2022 (*36 months* after 4.0.0).
 
-#### 2.x Security Mode
+#### 2.x EOL
 
-2.x is no longer receiving bug fix releases.
+2.x has reached end of life and it will have no new releases.
 
 * Release bugfixes until December 15 2020 (*12 months* after 4.0.0).
 * Release security fixes until June 15 2021 (*18 months* after 4.0.0).
