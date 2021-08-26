@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | 2.x [EOL] | 2.x | PHP 5.4 | PHP 7.4 |
 | 3.x | 3.x / 3.next | PHP 5.6 | PHP 7.4 |
-| 4.x | master / 4.next | PHP 7.2 | Latest |
+| 4.x | 4.x / 4.next | PHP 7.2 | Latest |
 | 5.0 | 5.0 | PHP 8.0 | Latest |
 
 Note: PHP 8+ compatibility with CakePHP 4.2+.
