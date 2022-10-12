@@ -3,7 +3,7 @@
 | CakePHP core | branch | PHP min | PHP max |
 | --- | --- | --- | --- |
 | 2.x [EOL] | 2.x | PHP 5.4 | PHP 7.4 |
-| 3.x | 3.x / 3.next | PHP 5.6 | PHP 7.4 |
+| 3.x | 3.x | PHP 5.6 | PHP 7.4 |
 | 4.x | 4.x / 4.next | PHP 7.2 | Latest |
 | 5.0 | 5.x | PHP 8.1 | Latest |
 
