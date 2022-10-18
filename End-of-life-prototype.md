@@ -7,7 +7,7 @@ title CakePHP Release Lifetimes
 dateFormat YYYY-MM-DD
 
 section CakePHP 4.4
-Active Support :active, r44, 2022-06-06, 1y
+Active Support :active, r44, 2022-06-06, 2023-01-01
 
 section CakePHP 4.3
 Active Support :done, r43, 2021-10-13, 2022-06-06
