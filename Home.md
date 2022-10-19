@@ -26,7 +26,6 @@ We are actively working on the next release of CakePHP 4, and starting developme
 
 * [[4.4 Roadmap]]
 * [[4.3 Roadmap]]
-* [[4.2 Roadmap]]
 
 #### 3.x Maintenance Mode
 
