@@ -16,8 +16,8 @@ Each minor release (4.4.x, 4.5.x, etc) of CakePHP will receive bugfixes until th
 | 3.x       | 5.6 - 7.4 | 2015-03-22 | 🛑 2021-12-15 | 2022-12-15 | 
 | 4.2       | 7.2 - 8.1 | 2020-12-20 | 🛑 2021-10-23 | active |
 | 4.3       | 7.2 - 8.1 | 2021-10-23 | 🛑 2022-06-06 | active |
-| 4.4       | 7.2 - 8.2 | 2022-06-06 | active | active |
-| 4.5 (upcoming) | 7.2 - 8.1 | ? | ? | ? |
+| 4.4       | 7.4 - 8.2 | 2022-06-06 | active | active |
+| 4.5 (upcoming) | 7.2 - 8.2 | ? | ? | ? |
 | 5.0 (upcoming) | 8.2 | ? | ? | ? |
 
 *The 2.x and 3.x branches had extended support windows, as they predated the above process.*
