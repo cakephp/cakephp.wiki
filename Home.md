@@ -2,8 +2,8 @@
 
 | CakePHP core | branch | PHP min | PHP max |
 | --- | --- | --- | --- |
-| 2.x [EOL] | 2.x | PHP 5.4 | PHP 7.4 |
-| 3.x | 3.x | PHP 5.6 | PHP 7.4 |
+| 2.x **EOL** | 2.x | PHP 5.4 | PHP 7.4 |
+| 3.x **EOL** | 3.x | PHP 5.6 | PHP 7.4 |
 | 4.x | 4.x / 4.next | PHP 7.2 | Latest |
 | 5.0 (upcoming) | 5.x | PHP 8.1 | Latest |
 
@@ -27,14 +27,14 @@ We are actively working on the next release of CakePHP 4, and starting developme
 * [[4.4 Roadmap]]
 * [[4.3 Roadmap]]
 
-#### 3.x Maintenance Mode
+#### 3.x End of Life
 
-3.10 is the last planned feature release for 3.x. 
+3.x has reached end of life and it will have no new releases. 
 
 * Release bug fixes until December 15 2021 (*24 months* after 4.0.0).
 * Release security fixes until December 15 2022 (*36 months* after 4.0.0).
 
-#### 2.x EOL
+#### 2.x End of Life
 
 2.x has reached end of life and it will have no new releases.
 
