@@ -7,7 +7,16 @@
 | 4.x | 4.x / 4.next | PHP 7.2 | Latest |
 | 5.0 | 5.x | PHP 8.1 | Latest |
 
-Note: PHP 8+ compatibility with CakePHP 4.2+.
+Note: PHP 8+ compatibility was added in CakePHP 4.2+.
+
+### Important Future Release Dates
+
+As [previously communicated](https://bakery.cakephp.org/2023/01/01/cakephp_3_end_of_life_3105_released.html), 4.x will:
+
+* Receive bug fixes and feature releases until September 2025.
+* Receive security fixes until September 2026.
+
+These dates are subject to extension based on community feedback and usage.
 
 ## Contributing to CakePHP
 
