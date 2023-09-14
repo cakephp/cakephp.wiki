@@ -29,10 +29,10 @@ We are actively working on the next release of CakePHP 4, and starting developme
 #### Next Releases
 
 * [[4.5 Roadmap]]
-* [[5.0 Roadmap]]
 
 #### Previous Release
 
+* [[5.0 Roadmap]]
 * [[4.4 Roadmap]]
 * [[4.3 Roadmap]]
 
