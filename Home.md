@@ -7,7 +7,9 @@
 | 4.x | 4.x / 4.next | PHP 7.2 | Latest |
 | 5.0 | 5.x / 5.next | PHP 8.1 | Latest |
 
-Note: PHP 8+ compatibility was added in CakePHP 4.2+.
+Note: 
+- PHP 8.0+ compatibility was added in CakePHP 4.2+.
+- PHP 8.2+ compatibility was added in CakePHP 4.4+.
 
 ### Important Future Release Dates
 
