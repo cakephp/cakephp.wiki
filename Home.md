@@ -27,7 +27,8 @@ There are lots of ways you can help with CakePHP. We have [guides in the book](h
 
 ### What's Next
 
-We are actively working on the next release of CakePHP 4, and starting development on CakePHP 5. CakePHP 3 is in maintenance mode, and receiving regular patch releases. Check out the active roadmaps below to see what the team is thinking about!
+We are actively working on the next minor release of CakePHP 5, and starting development on CakePHP 6. 
+Check out the active roadmaps below to see what the team is thinking about!
 
 #### Next Releases
 
