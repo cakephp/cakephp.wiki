@@ -16,7 +16,7 @@ Note:
 
 As [previously communicated](https://bakery.cakephp.org/2023/01/01/cakephp_3_end_of_life_3105_released.html), 4.x will:
 
-* Receive bug fixes and feature releases until September 2025.
+* Receive bug fixes until September 2025.
 * Receive security fixes until September 2026.
 
 These dates are subject to extension based on community feedback and usage.
