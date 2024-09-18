@@ -6,7 +6,8 @@
 | 3.x **EOL** | 3.x | PHP 5.6 | PHP 7.4 |
 | 4.x | 4.x / 4.next | PHP 7.2 | Latest |
 | 5.0 | 5.x | PHP 8.1 | Latest |
-| 5.1 (planned) | 5.next | PHP 8.1 | Latest |
+| 5.1 | 5.x | PHP 8.1 | Latest |
+| 5.2 (planned) | 5.next | PHP 8.1 | Latest |
 
 Note: 
 - PHP 8.0+ compatibility was added in CakePHP 4.2+.
@@ -32,14 +33,16 @@ Check out the active roadmaps below to see what the team is thinking about!
 
 #### Next Releases
 
-* [[4.5 Roadmap]]
-* [[5.1 Roadmap]]
+* [[4.6 Roadmap]]
+* [[5.2 Roadmap]]
 * [[6.0 Ideas]]
 
 
 #### Previous Release
 
 * [[5.0 Roadmap]]
+* [[5.1 Roadmap]]
+* [[4.5 Roadmap]]
 * [[4.4 Roadmap]]
 * [[4.3 Roadmap]]
 
