@@ -40,11 +40,10 @@ Check out the active roadmaps below to see what the team is thinking about!
 
 #### Previous Release
 
-* [[5.0 Roadmap]]
 * [[5.1 Roadmap]]
+* [[5.0 Roadmap]]
 * [[4.5 Roadmap]]
 * [[4.4 Roadmap]]
-* [[4.3 Roadmap]]
 
 #### 3.x End of Life
 
