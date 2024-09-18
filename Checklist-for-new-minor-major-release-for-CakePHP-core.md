@@ -1,0 +1,6 @@
+### Additional tasks after new minor/major version is tagged 
+
+* Merge `*.next` into `*.x` and tag new release for the app skeleton
+* Merge `*.next` into `*.x` for the [docs](https://github.com/cakephp/docs/)
+* Make required changes to [cakephp-api-docs](https://github.com/cakephp/cakephp-api-docs) to deploy API docs for new version
+* Check the version for CakePHP package dependencies for the plugins and tag new releases.
