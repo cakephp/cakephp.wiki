@@ -1,3 +1,6 @@
+### Task before tagging a new version
+* Bump up the CakePHP split package dependencies to the new minor or major version.
+
 ### Additional tasks after new minor/major version is tagged 
 
 * Merge `*.next` into `*.x` and tag new release for the app skeleton
