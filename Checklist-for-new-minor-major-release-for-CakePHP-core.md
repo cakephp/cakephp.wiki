@@ -5,3 +5,4 @@
 * Update `config/conf.py` in cakephp/docs and update version references and `is_prerelease` option.
 * Make required changes to [cakephp-api-docs](https://github.com/cakephp/cakephp-api-docs) to deploy API docs for new version
 * Check the version for CakePHP package dependencies for the plugins and tag new releases.
+* Update cakephp.org to display the new version.
