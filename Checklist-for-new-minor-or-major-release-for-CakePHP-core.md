@@ -1,5 +1,5 @@
 ### Task before tagging a new version
-* Bump up the CakePHP split package dependencies to the new minor or major version.
+* Bump up the split package dependencies to the new minor or major version.
 
 ### Additional tasks after new minor/major version is tagged 
 
