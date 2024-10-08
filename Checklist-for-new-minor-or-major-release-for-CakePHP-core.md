@@ -10,3 +10,6 @@
 * Check the version for CakePHP package dependencies for the plugins and tag new releases.
 * Update cakephp.org to display the new version.
 * Update release & support info on [CakePHP's page on endoflife.date](https://endoflife.date/cakephp)
+
+### Additional tasks after new major version
+* Update the CakePHP version where required. For e.g. URLs to the manual in docblocks and bake templates.
