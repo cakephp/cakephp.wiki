@@ -45,6 +45,11 @@ Check out the active roadmaps below to see what the team is thinking about!
 * [[4.5 Roadmap]]
 * [[4.4 Roadmap]]
 
+#### 4.x End of Life
+
+* Release bug fixes until September 10 2025 (24 months after 5.0.0).
+* Release security fixes until December 10 2026 (36 months after 5.0.0).
+
 #### 3.x End of Life
 
 3.x has reached end of life and it will have no new releases. 
