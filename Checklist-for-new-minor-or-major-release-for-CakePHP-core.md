@@ -1,5 +1,6 @@
-### Tasks before tagging a new version
+### Tasks before tagging a new minor version
 * Bump up the split package dependencies to the new minor or major version.
+* Update deps and branch aliases in composer.json of split packages.
 
 ### Tasks before tagging a new major version
 * Update the CakePHP version where required. For e.g. URLs to the manual in docblocks and bake templates.
