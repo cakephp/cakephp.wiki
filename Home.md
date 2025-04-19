@@ -8,7 +8,7 @@
 | 5.0 | 5.x | PHP 8.1 | Latest |
 | 5.1 | 5.x | PHP 8.1 | Latest |
 | 5.2 | 5.x | PHP 8.1 | Latest |
-| 5.3 (in development) | 5.next | PHP 8.1 | Latest |
+| 5.3 (in development) | 5.next | PHP 8.2 | Latest |
 | 6.0 (in development) | 6.x | PHP 8.4 | Latest |
 
 Note: 
