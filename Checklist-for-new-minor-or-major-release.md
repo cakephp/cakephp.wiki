@@ -1,3 +1,5 @@
+## Core
+
 ### Tasks before tagging a new minor version
 * Bump up the split package dependencies to the new minor or major version.
 * Update deps and branch aliases in composer.json of split packages.
@@ -14,3 +16,20 @@
 * Check the version for CakePHP package dependencies for the plugins and tag new releases.
 * Update [cakephp.org](https://github.com/cakephp/cakephp.org/blob/master/config/site.php) to display the new version.
 * Update release & support info on [CakePHP's page on endoflife.date](https://endoflife.date/cakephp)
+
+## Plugins (Bake, Auth, DebugKit etc.)
+
+### Minor release
+
+First make sure, that the latest bugfix release contains all the commits, which are present in the current `*.x` branch.
+E.g. https://github.com/cakephp/bake/compare/3.3.1...3.x
+
+If there are commits not yet released as a bugfix, create a bugfix release first.
+
+Otherwise, merge `*.next` into `*.x` and tag a new release
+
+### Major release
+
+First make sure everything described in `Minor release` has been done.
+
+--to be extended--
