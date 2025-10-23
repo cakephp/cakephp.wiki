@@ -15,7 +15,7 @@ Note:
 - PHP 8.0+ compatibility was added in CakePHP 4.2+.
 - PHP 8.2+ compatibility was added in CakePHP 4.4+.
 - PHP 8.3+ compatibility was added in CakePHP 4.5+.
-- PHP 8.4+ compatibility was added in CakePHP 5.1+.
+- PHP 8.4+/8.5+ compatibility was added in CakePHP 5.1+.
 
 ### Important Future Release Dates
 
