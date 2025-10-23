@@ -5,7 +5,7 @@
 | 2.x **EOL** | 2.x | PHP 5.4 | PHP 7.4 |
 | 3.x **EOL** | 3.x | PHP 5.6 | PHP 7.4 |
 | 4.x | 4.x / 4.next | PHP 7.2 | PHP 8.3 |
-| 5.0 | 5.x | PHP 8.1 | Latest |
+| 5.0 | 5.x | PHP 8.1 | PHP 8.4 |
 | 5.1 | 5.x | PHP 8.1 | Latest |
 | 5.2 | 5.x | PHP 8.1 | Latest |
 | 5.3 (in development) | 5.next | PHP 8.2 | Latest |
