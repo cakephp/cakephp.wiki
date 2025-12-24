@@ -1,5 +1,8 @@
 ## Core
 
+### Pre tag/release tasks which can be done at any time
+* make sure all deprecated code is removed from the `*.next` or `*.x` branch
+
 ### Tasks before tagging a new minor version
 * Bump up the split package dependencies to the new minor or major version.
 * Update deps and branch aliases in composer.json of split packages.
