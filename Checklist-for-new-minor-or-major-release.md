@@ -25,6 +25,14 @@
 * Update [cakephp.org](https://github.com/cakephp/cakephp.org/blob/master/config/site.php) to display the new version.
 * Update release & support info on [CakePHP's page on endoflife.date](https://endoflife.date/cakephp)
 
+## Security Fixes
+
+When a security fix is done, we typically backport to the last 2 minors of a branch. For example, if 5.3 is the current branch, fixes would be backported to 5.2 and 5.1. To backport a fix you'll need to:
+
+1. Create a branch for the *last tag* in the release series. You can see the list of tags with `git tag | grep 5.1` and create a branch with `git checkout -b 5.1.x  refs/tags/5.1.6`
+2. Find the sha(s) of the fix and cherrypick them onto the release branch.
+3. Run the regular release tooling `make release VERSION=5.1.7 APP_VERSION='5.1.*'`. 
+
 ## Plugins (Bake, Auth, DebugKit etc.)
 
 ### Minor release
