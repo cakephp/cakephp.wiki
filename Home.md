@@ -2,6 +2,7 @@
 
 | CakePHP core | branch | PHP min | PHP max |
 | --- | --- | --- | --- |
+| 6.0 (in development) | 6.x | PHP 8.4 | Latest |
 | 2.x **EOL** | 2.x | PHP 5.4 | PHP 7.4 |
 | 3.x **EOL** | 3.x | PHP 5.6 | PHP 7.4 |
 | 4.x | 4.x / 4.next | PHP 7.2 | PHP 8.3 |
@@ -9,7 +10,29 @@
 | 5.1 | 5.x | PHP 8.1 | Latest |
 | 5.2 | 5.x | PHP 8.1 | Latest |
 | 5.3 | 5.next | PHP 8.2 | Latest |
-| 6.0 (in development) | 6.x | PHP 8.4 | Latest |
+
+## Supported versions
+
+﻿We support fixing security issues on the following releases:
+
+| Version | Supported          | Security fixes until
+| ------- | ------------------ | --------------------
+| 5.4     | :white_check_mark: | The release of 5.6
+| 5.3     | :white_check_mark: | The release of 5.5
+| 5.2     | :white_check_mark: | The release of 5.4
+| 5.1     | :x:                | The release of 5.3 (Jan 9 2026)
+| 5.0     | :x:                | The release of 5.2 (Mar 29 2025)
+| 4.6     | :white_check_mark: | The release of 6.0
+| 4.5     | :white_check_mark: | 36 Months after the release of 5.0 (09 Sep 2026)
+| 4.4     | :white_check_mark: | 36 Months after the release of 5.0 (09 Sep 2026)
+| 4.3     | :white_check_mark: | 36 Months after the release of 5.0 (09 Sep 2026)
+| 4.2     | :x:                | No longer supported
+| 4.1     | :x:                | No longer supported
+| 4.0     | :x:                | No longer supported
+| 3.10.x  | :x:                | No longer supported
+| 2.10.x  | :x:                | No longer supported
+
+
 
 Note: 
 - PHP 8.0+ compatibility was added in CakePHP 4.2+.
