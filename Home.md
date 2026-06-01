@@ -3,13 +3,19 @@
 | CakePHP core | branch | PHP min | PHP max |
 | --- | --- | --- | --- |
 | 6.0 (in development) | 6.x | PHP 8.4 | Latest |
-| 2.x **EOL** | 2.x | PHP 5.4 | PHP 7.4 |
-| 3.x **EOL** | 3.x | PHP 5.6 | PHP 7.4 |
-| 4.x | 4.x / 4.next | PHP 7.2 | PHP 8.3 |
-| 5.0 | 5.x | PHP 8.1 | PHP 8.3 |
-| 5.1 | 5.x | PHP 8.1 | Latest |
-| 5.2 | 5.x | PHP 8.1 | Latest |
 | 5.3 | 5.next | PHP 8.2 | Latest |
+| 5.2 | 5.x | PHP 8.1 | PHP 8.4 |
+| 5.1 | 5.x | PHP 8.1 | PHP 8.4 |
+| 5.0 | 5.x | PHP 8.1 | PHP 8.3 |
+| 4.x | 4.x / 4.next | PHP 7.2 | PHP 8.3 |
+| 3.x **EOL** | 3.x | PHP 5.6 | PHP 7.4 |
+| 2.x **EOL** | 2.x | PHP 5.4 | PHP 7.4 |
+
+**Note**: 
+- PHP 8.0+ compatibility was added in CakePHP 4.2+.
+- PHP 8.2+ compatibility was added in CakePHP 4.4+.
+- PHP 8.3+ compatibility was added in CakePHP 4.5+.
+- PHP 8.4+/8.5+ compatibility was added in CakePHP 5.1+.
 
 ## Supported versions
 
@@ -33,12 +39,6 @@
 | 2.10.x  | :x:                | No longer supported
 
 
-
-Note: 
-- PHP 8.0+ compatibility was added in CakePHP 4.2+.
-- PHP 8.2+ compatibility was added in CakePHP 4.4+.
-- PHP 8.3+ compatibility was added in CakePHP 4.5+.
-- PHP 8.4+/8.5+ compatibility was added in CakePHP 5.1+.
 
 ### Important Future Release Dates
 
