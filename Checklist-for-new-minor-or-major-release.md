@@ -7,8 +7,8 @@
 
 * Bump up the split package dependencies to the new minor or major version.
   ```vim
-  Ack '5\.3\.*' src/
-  cdo s/5.3.*@dev/5.4.*@dev/ | update
+  Ack '5\.4\.\*@dev' src/
+  cdo s/5.4.*@dev/5.4.*@dev/ | update
   ```
 * Update deps and branch aliases in composer.json of split packages.
 
