@@ -19,7 +19,7 @@
 
 * Merge `*.next` into `*.x` and tag new release for the app skeleton.
 * Merge `*.next` into `*.x` for the [docs](https://github.com/cakephp/docs/)
-* Update `.vitepress/config.js` in cakephp/docs and update `fullversion`, `base`, `hostname` and `versionBanner.message` to not reference the `.next` branch name. Example](https://github.com/cakephp/docs/commit/21f3e608ea7c4ec4303913b26b72d2d53b3cd307)
+* Update `.vitepress/config.js` in cakephp/docs and update `fullversion`, `base`, `hostname` and `versionBanner.message` to not reference the `.next` branch name. [Example](https://github.com/cakephp/docs/commit/21f3e608ea7c4ec4303913b26b72d2d53b3cd307)
 * Make required changes to [cakephp-api-docs](https://github.com/cakephp/cakephp-api-docs) to deploy API docs for new version. [Example](https://github.com/cakephp/cakephp-api-docs/commit/92046e2697f388ec55d7bb765061b8c22af1d99b)
 * Check the version for CakePHP package dependencies for the plugins and tag new releases.
 * Update [cakephp.org](https://github.com/cakephp/cakephp.org/blob/master/config/site.php) to display the new version.
