@@ -78,7 +78,7 @@ Check out the active roadmaps below to see what the team is thinking about!
 #### 4.x End of Life
 
 * Release bug fixes until September 10 2025 (24 months after 5.0.0).
-* Release security fixes until December 10 2026 (36 months after 5.0.0).
+* Release security fixes until CakePHP 6.0 has been released (TBD).
 
 #### 3.x End of Life
 
