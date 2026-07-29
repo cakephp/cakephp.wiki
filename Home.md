@@ -61,18 +61,16 @@ Check out the active roadmaps below to see what the team is thinking about!
 
 #### Next Releases
 
+* [[5.5 Roadmap]] (in development on `5.next`)
+* [[6.0 Ideas]] (in development on `6.x`)
 
-* [[6.0 Ideas]]
+#### Previous Releases
+
 * [[5.3 Roadmap]]
-* [[4.7 Roadmap]]
-
-
-#### Previous Release
-
-* [[4.6 Roadmap]]
 * [[5.2 Roadmap]]
 * [[5.1 Roadmap]]
 * [[5.0 Roadmap]]
+* [[4.6 Roadmap]]
 * [[4.5 Roadmap]]
 * [[4.4 Roadmap]]
 
