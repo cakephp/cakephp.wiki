@@ -25,6 +25,13 @@
 * Update [cakephp.org](https://github.com/cakephp/cakephp.org/blob/master/config/site.php) to display the new version.
 * Update release & support info on [CakePHP's page on endoflife.date](https://endoflife.date/cakephp)
 
+### Wiki tasks after a new minor/major version is tagged
+
+* Create the `X.Y Roadmap` page for the *next* minor.
+* Move the released `X.Y Roadmap` link from "Next Releases" to "Previous Releases" on [[Home]], and add it to [[Archived Roadmaps]].
+* Point the "next minor" entry in `_Sidebar.md` at the new roadmap page.
+* Update the version map and supported-versions tables on [[Home]].
+
 ### Security Fixes
 
 When a security fix is done, we typically backport to the last 2 minors of a branch. For example, if 5.3 is the current branch, fixes would be backported to 5.2 and 5.1. To backport a fix you'll need to:
