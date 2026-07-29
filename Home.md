@@ -2,10 +2,10 @@
 
 | CakePHP core | branch | PHP min | PHP max |
 | --- | --- | --- | --- |
-| 6.0 (in development) | 6.x | PHP 8.4 | Latest |
-| 5.5 | 5.next | PHP 8.2 | Latest |
-| 5.4 | 5.x | PHP 8.2 | Latest |
-| 5.3 | - | PHP 8.2 | Latest |
+| 6.0 (in development) | 6.x | PHP 8.4 | Latest (PHP 8.5 confirmed) |
+| 5.5 | 5.next | PHP 8.2 | Latest (PHP 8.5 confirmed) |
+| 5.4 | 5.x | PHP 8.2 | Latest (PHP 8.5 confirmed) |
+| 5.3 | - | PHP 8.2 | Latest (PHP 8.5 confirmed) |
 | 5.1 | - | PHP 8.1 | PHP 8.4 |
 | 5.0-5.2 | - | PHP 8.1 | PHP 8.3 |
 | 4.x | 4.x / 4.next | PHP 7.2 | PHP 8.3 |
