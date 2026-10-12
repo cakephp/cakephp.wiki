@@ -43,12 +43,12 @@
 
 ### Important Future Release Dates
 
-As [previously communicated](https://bakery.cakephp.org/2023/01/01/cakephp_3_end_of_life_3105_released.html), 4.x will:
+As [previously communicated](https://bakery.cakephp.org/2023/01/01/cakephp_3_end_of_life_3105_released.html), 4.4 and 4.5 will:
 
 * Receive bug fixes until September 2025.
 * Receive security fixes until September 2026.
 
-These dates are subject to extension based on community feedback and usage.
+The 4.6 release will continue to have bugfix and security fixes applied until 6.0 releases. These dates are subject to extension based on community feedback and usage.
 
 ## Contributing to CakePHP
 
