@@ -27,11 +27,11 @@
 | 5.4     | :white_check_mark: | The release of 5.7
 | 5.3     | :white_check_mark: | The release of 5.6
 | 5.2     | :white_check_mark: | The release of 5.5
-| 5.1     | :x:                | The release of 5.4 (Jul 19 2026)
-| 5.0     | :x:                | The release of 5.2 (Mar 29 2025)
+| 5.1     | :x:                | The release of 5.4 (Ended Jul 19 2026)
+| 5.0     | :x:                | The release of 5.2 (Ended Mar 29 2025)
 | 4.6     | :white_check_mark: | The release of 6.0
-| 4.5     | :white_check_mark: | 36 Months after the release of 5.0 (09 Sep 2026)
-| 4.4     | :white_check_mark: | 36 Months after the release of 5.0 (09 Sep 2026)
+| 4.5     | :x:                | No longer supported (Ended Sep 09 2026)
+| 4.4     | :x:                | No longer supported (Ended Sep 09 2026)
 | 4.3     | :x:                | No longer supported
 | 4.2     | :x:                | No longer supported
 | 4.1     | :x:                | No longer supported
