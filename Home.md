@@ -46,14 +46,13 @@ CakePHP is maintained by volunteers. When we can backport a security fix to an E
 
 
 
-### Important Future Release Dates
+### Important Release Dates
 
-As [previously communicated](https://bakery.cakephp.org/2023/01/01/cakephp_3_end_of_life_3105_released.html), 4.4 and 4.5:
-
-* Received bug fixes until September 2025.
-* Received security fixes until September 2026.
+As announced with the [3.x end of life](https://bakery.cakephp.org/2023/01/01/cakephp_3_end_of_life_3105_released.html), 4.4 and 4.5 received bug fixes until September 2025 and security fixes until September 2026.
 
 The 4.6 release will continue to have bugfix and security fixes applied until 6.0 releases. These dates are subject to extension based on community feedback and usage.
+
+5.5 and 6.0 don't have release dates yet. Recent 5.x minors have been released 6 to 12 months apart.
 
 ## Contributing to CakePHP
 
@@ -81,7 +80,7 @@ Check out the active roadmaps below to see what the team is thinking about!
 
 #### 4.x End of Life
 
-* Release bug fixes until September 10 2025 (24 months after 5.0.0).
+* Release bug fixes until September 10 2025 (24 months after 5.0.0). 4.6 continues to receive bug fixes until CakePHP 6.0 has been released.
 * Release security fixes until CakePHP 6.0 has been released (TBD).
 
 #### 3.x End of Life
